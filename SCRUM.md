@@ -1,5 +1,5 @@
 # SCRUM
-## Mitä SCRUM on?
-SCRUM (tai Scrum) määrittää puitteet, joiden avulla pystytään käsittelemään projektin kannalta haastavia ongelmakohtia samalla 
+## SCRUM määritelmä
+SCRUM (tai Scrum) tarjoaa yrityksille sekä organisaatioille puitteet tuottaa arvoa ratkaisemalla monimutkaisia ongelmia mukautuvilla ratkaisuilla. 
 
 ## Mitä SCRUM _ei_ ole?
