@@ -1,0 +1,15 @@
+# Welcome to the agile-methods-dth wiki!
+
+Tämän wikin tarkoituksena on toimia ketterän kehityksen ohjeistuksena Digitalents Helsingille. Ohjeistus on tarkoitettu palvelemaan pääasiassa Softa-tiimin tarpeita, mutta on täysin sovellettavissa myös muiden tiimien toiminnassa!
+
+## Mitä wiki pitää sisällään:
+### Ketterä kehitys (Agile)
+  * Mikä, mitä, miten?
+### SCRUM
+  * Mikä, mitä, miten?
+  * Roolit
+### Lähteet
+
+## Mitä wiki ei pidä sisällään:
+  * Tiukasti noudatettavia linjauksia.
+  * Kiveen hakattuja sääntöjä, joita noudattamalla jokainen projekti onnistuu 100% varmasti.
