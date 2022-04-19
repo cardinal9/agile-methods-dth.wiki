@@ -1,5 +1,7 @@
 # Welcome to the agile-methods-dth wiki!
 
+**_TÄMÄ SIVU ON LUONNOS JA SITEN TULEE MUUTTUMAAN MAHDOLLISESTI HYVINKIN HUOMATTAVASTI!_**
+
 Tämän wikin tarkoituksena on toimia ketterän kehityksen ohjeistuksena Digitalents Helsingille. Ohjeistus on tarkoitettu palvelemaan pääasiassa Softa-tiimin tarpeita, mutta on täysin sovellettavissa myös muiden tiimien toiminnassa!
 
 ## Mitä wiki pitää sisällään:
