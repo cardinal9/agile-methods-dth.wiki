@@ -26,10 +26,19 @@ SCRUM tiimi on lähtökohtaisesti kooltaan pieni. Tiimi työskentelee itsenäise
     * Järjestelee ja ylläpitää (päivittää) työjonon sisältöä.
     * Huolehtii että tiimi ymmärtää työjonon määritellyt tehtävät.
 
-Tuoteomistaja voi itse hoitaa edellä luetellut tehtävät tai delegoida ne muiden hoidettaviksi. Joka tapauksessa vastuu säilyy tuoteomistajalla.
-Jotta tuoteomistaja onnistuu tehtävissään tulee koko organisaation kunnioittaa tämän tekemiä päätöksiä. Tuoteomistajan tekemiä ratkaisuja voi tarkastella työjonon sisällöstä ja järjestyksestä sekä Sprintin katselmuksessa.
+  * Tuoteomistaja voi itse hoitaa edellä luetellut tehtävät tai 
+    delegoida ne muiden hoidettaviksi. Joka tapauksessa vastuu säilyy 
+    tuoteomistajalla.
+    Jotta tuoteomistaja onnistuu tehtävissään tulee koko organisaation 
+    kunnioittaa tämän tekemiä päätöksiä. Tuoteomistajan tekemiä 
+    ratkaisuja voi tarkastella työjonon sisällöstä ja järjestyksestä 
+    sekä Sprintin katselmuksessa.
 
-Tuoteomistaja on vain ja ainoastaan tähän tehtävään määritetty henkilö. Tuoteomistajan päätökset tekee siis vain kyseinen henkilö itse. Tämä tarkoittaa sitä, että mahdolliset muutokset työjonoon tulee hyväksyttää tuoteomistajalla. Ilman tämän suostumusta ei muutoksia voida tehdä.
+  * Tuoteomistaja on vain ja ainoastaan tähän tehtävään määritetty 
+    henkilö. Tuoteomistajan päätökset tekee siis vain kyseinen henkilö 
+    itse. Tämä tarkoittaa sitä, että mahdolliset muutokset työjonoon 
+    tulee hyväksyttää tuoteomistajalla. Ilman tämän suostumusta ei 
+    muutoksia voida tehdä.
 
 * Kehitystiimi
   * Kehitystiimi on joukko aktiivisia ja yhteisötyökykyisiä kehittäjiä, 
