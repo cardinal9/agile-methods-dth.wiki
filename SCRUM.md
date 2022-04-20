@@ -1,7 +1,7 @@
 # SCRUM
 ## SCRUM määritelmä
-SCRUM (tai Scrum) tarjoaa yrityksille sekä organisaatioille, paremman sanan puutteessa, puitteet tuottaa arvoa ratkaisemalla monimutkaisia ongelmia mukautuvilla ratkaisuilla. Käytännössä Scrum vaatii Scrum Masteria edistämään ympäristöä jossa:
-1. Tuoteomistaja (Product Owner) järjestelee ratkaistavan projektin Product Backlogiin. (Suomennetaan kunhan keritään t.lammas).
+SCRUM (tai Scrum) on työkalu, joka tarjoaa yrityksille sekä organisaatioille puitteet tuottaa arvoa ratkaisemalla monimutkaisia ongelmia mukautuvilla ratkaisuilla. Käytännössä Scrum vaatii Scrum Masteria edistämään ympäristöä jossa:
+1. Tuoteomistaja (Product Owner) järjestelee ratkaistavan projektin Product Backlog:iin (Työjono).
 2. Scrum tiimi työstää tiettyä osaa projektista luoden työlle lisäarvoa.
 3. Scrum tiimi ja sidosryhmät tarkastelevat yhdessä tuloksia ja säätävät tavoitteita seuraavaa Sprintiä varten.
 4. Toistetaan kaikki uudelleen.
