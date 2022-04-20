@@ -7,13 +7,12 @@ SCRUM (tai Scrum) on työkalu, joka tarjoaa yrityksille sekä organisaatioille p
 4. Toistetaan kaikki uudelleen.
 
 
-
 ## Mitä SCRUM _ei_ ole?
 SCRUM ei ole työskentelyä tai työkulttuuria tiukasti määräävä ohjesääntö. Se on enemmänkin "tarkoituksella keskeneräinen" työkalu tarjoten vain tarvittavat osat SCRUM teorian toteuttamiselle.
 
 ## Roolit
 SCRUM tiimi on lähtökohtaisesti kooltaan pieni. Tiimi työskentelee itsenäisesti ja päättää itse kuka tekee mitä, milloin ja miten. Roolit jotka SCRUM tunnistaa ovat:
-* Tuoteomistaja
+###  Tuoteomistaja
   * Tuoteomistajan vastuulla on työjonon hallinta. Tuoteomistaja 
     huolehtii, että tiimi tuottaa mahdollisimman paljon lisäarvoa 
     sidosryhmille. Mitä tällä käytännössä tarkoitetaan voi 
@@ -40,7 +39,7 @@ SCRUM tiimi on lähtökohtaisesti kooltaan pieni. Tiimi työskentelee itsenäise
     tulee hyväksyttää tuoteomistajalla. Ilman tämän suostumusta ei 
     muutoksia voida tehdä.
 
-* Kehitystiimi
+###  Kehitystiimi
   * Kehitystiimi on joukko aktiivisia ja työlleen omistautuneita 
     tekijöitä, jotka ovat sitoutuneet luomaan minkä tahansa 
     käyttökelpoisen lisäyksen sprinttien aikana.
@@ -55,11 +54,11 @@ SCRUM tiimi on lähtökohtaisesti kooltaan pieni. Tiimi työskentelee itsenäise
       sprintin tavoitteisiin.
     * Pitämään toisiaan tilivelvollisina ammattilaisina.
 
-* Scrum Master
+###  Scrum Master
   * Scrum Master on vastuussa SCRUM:in toteuttamisesta. Hänen 
     vastuullaan on auttaa kehitystiimiä sekä organisaatiota ymmärtämään 
     SCRUM:ia niin käytännössä kuin teoriassakin.
-  * Scrum Masterin vastuulla on kehitystiimin tehokkuus. Scrum Master 
+  * Scrum Masterin vastuulla on kehitystiimin tehokkuudesta huolehtiminen. Scrum Master 
     mahdollistaa kehitystiimin toiminnan kehittämisen SCRUM:in 
     määrittelemien raamien sisällä.
 
@@ -92,7 +91,7 @@ Organisaatiota Scrum Master palvelee mm:
     empiiristä lähestymistapaa monimutkaiseen työhön.
   * Poistaa muureja sidosryhmien ja Scrum tiimin väliltä.
 
-* Sidosryhmät
+###  Sidosryhmät
   * Kaikki ulkoiset toimijat, kuten loppukäyttäjät, hankehallinto tai 
     muut SCRUM tiimit.
 
