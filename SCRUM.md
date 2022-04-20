@@ -9,7 +9,7 @@ SCRUM (tai Scrum) on työkalu, joka tarjoaa yrityksille sekä organisaatioille p
 
 
 ## Mitä SCRUM _ei_ ole?
-SCRUM ei ole työskentelyä tai työkulttuuria tiukasti määräävä ohjesääntö. Se on enemmänkin "tarkoituksella keskeneräinen" tarjoten vain tarvittavat osat SCRUM teorian toteuttamiselle.
+SCRUM ei ole työskentelyä tai työkulttuuria tiukasti määräävä ohjesääntö. Se on enemmänkin "tarkoituksella keskeneräinen" työkalu tarjoten vain tarvittavat osat SCRUM teorian toteuttamiselle.
 
 ## Roolit
 SCRUM tiimi on lähtökohtaisesti kooltaan pieni. Tiimi työskentelee itsenäisesti ja päättää itse kuka tekee mitä, milloin ja miten. Roolit jotka SCRUM tunnistaa ovat:
@@ -41,9 +41,56 @@ SCRUM tiimi on lähtökohtaisesti kooltaan pieni. Tiimi työskentelee itsenäise
     muutoksia voida tehdä.
 
 * Kehitystiimi
-  * Kehitystiimi on joukko aktiivisia ja yhteisötyökykyisiä kehittäjiä, 
-    jotka rakentavat toimivan ohjelmiston ja rakentamista tukevan 
-    kehitysympäristön. (muokataan)
+  * Kehitystiimi on joukko aktiivisia ja työlleen omistautuneita 
+    tekijöitä, jotka ovat sitoutuneet luomaan minkä tahansa 
+    käyttökelpoisen lisäyksen sprinttien aikana.
+  * Kehitystiimin osaamisvaatimukset ovat usein laajoja ja vaihtelevat 
+    töiden mukaan.
+  * Kehitystiimin on aina vastuussa:
+    * Sprintin työjonon luonnista. Sprintin työjono kattaa vain kyseisen 
+      sprintin tehtävät, se ei siis ole sama kuin projektin työjono.
+    * Laadun varmistamisesta noudattamalla Valmis-määritelmää 
+      (Definition of Done).
+    * Päivittäisestä suunnittelusta ja sen sopeuttamisesta sopimaan 
+      sprintin tavoitteisiin.
+    * Pitämään toisiaan tilivelvollisina ammattilaisina.
+
+* Scrum Master
+  * Scrum Master on vastuussa SCRUM:in toteuttamisesta. Hänen 
+    vastuullaan on auttaa kehitystiimiä sekä organisaatiota ymmärtämään 
+    SCRUM:ia niin käytännössä kuin teoriassakin.
+  * Scrum Masterin vastuulla on kehitystiimin tehokkuus. Scrum Master 
+    mahdollistaa kehitystiimin toiminnan kehittämisen SCRUM:in 
+    määrittelemien raamien sisällä.
+
+Scrum Master toimii tiiviisti yhteistyössä lähes kaikkien muiden Scrum tiimin osien kanssa. Kehitystiimiä Scrum Master palvelee mm:
+  * Kannustamalla ja valmentamalla tiiminjäseniä itsensä johtamiseen 
+    (tarvitaan parempi sana tälle) sekä ristikkäistoiminnallisuuteen.
+  * Auttaa kehitystiimiä keskittymään luomaan arvokkaita lisäyksiä jotka 
+    täyttävät Valmis-määritelmän vaatimukset.
+  * Poistaa esteitä kehitystiimiä hidastamasta.
+  * Varmistaa kaikkien SCRUM tapaamiset pidetään ja että näiden 
+    ilmapiiri säilyy positiivisena, pysyvät tehokkaina sekä pysyvät 
+    sovitussa aikaikkunassa.
+
+Tuoteomistajaa Scrum Master palvelee mm:
+  * Auttaa löytämään oikeat tekniikat tehokkaalle tuotetavoitteen 
+    määrittelylle sekä työjono manageroinnille.
+  * Auttaa Scrum tiimiä ymmärtämään ja hahmottamaan tarpeen selkeälle ja 
+    ytimekkäälle työjonolle.
+  * Auttaa laatimaan empiiristä tuotesuunnittelua monimutkaisessa 
+    ympäristössä.
+  * Eri sidosryhmien yhteistyön helpottaminen pyynnöstä tai 
+    tarvittaessa.
+
+Organisaatiota Scrum Master palvelee mm:
+  * Johtamalla, kouluttamalla ja valmentamalla organisaatiota SCRUM:in 
+    käyttössä.
+  * Suunnittelemalla ja ohjeistamalla SCRUM:in toteuttamisessa 
+    organisaatiossa.
+  * Auttaa työntekijöitä ja sidosryhmiä ymmärtämään ja toteuttamaan 
+    empiiristä lähestymistapaa monimutkaiseen työhön.
+  * Poistaa muureja sidosryhmien ja Scrum tiimin väliltä.
 
 * Sidosryhmät
   * Kaikki ulkoiset toimijat, kuten loppukäyttäjät, hankehallinto tai 
