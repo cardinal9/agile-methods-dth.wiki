@@ -16,15 +16,27 @@ SCRUM tiimi on lähtökohtaisesti kooltaan pieni. Tiimi työskentelee itsenäise
 * Tuoteomistaja
   * Tuoteomistajan vastuulla on työjonon hallinta. Tuoteomistaja 
     huolehtii, että tiimi tuottaa mahdollisimman paljon lisäarvoa 
-    sidosryhmille.
-* Scrum Master
-  * Vastuualueisiin kuuluu olla tuoteomistajan ja kehitystiimin apuna 
-    SCRUM prosessin optimoinnissa, sekä poistaa kehitystä jarruttavia 
-    esteitä niiden ilmetessä.
+    sidosryhmille. Mitä tällä käytännössä tarkoitetaan voi 
+    vaihdella välillä suurestikin eri organisaatioiden ja tiimien 
+    välillä.
+  * Tuoteomistaja on myös vastuussa työjonon tehokkaasta 
+    manageroinnista, joka tarkoittaa mm:
+    * Kehittää ja viestii selkeästi tuotetavoitteen eli mihin pyritään.
+    * Luo ja kommunikoi selkeästi työjonon sisällön.
+    * Järjestelee ja ylläpitää (päivittää) työjonon sisältöä.
+    * Huolehtii että tiimi ymmärtää työjonon määritellyt tehtävät.
+  * 
+
+Tuoteomistaja voi itse hoitaa edellä luetellut tehtävät tai delegoida ne muiden hoidettaviksi. Joka tapauksessa vastuu säilyy tuoteomistajalla.
+Jotta tuoteomistaja onnistuu tehtävissään tulee koko organisaation kunnioittaa tämän tekemiä päätöksiä. Tuoteomistajan tekemiä ratkaisuja voi tarkastella työjonon sisällöstä ja järjestyksestä sekä Sprintin katselmuksessa.
+
+Tuoteomistaja on vain ja ainoastaan tähän tehtävään määritetty henkilö. Tuoteomistajan päätökset tekee siis vain kyseinen henkilö itse. Tämä tarkoittaa sitä, että mahdolliset muutokset työjonoon tulee hyväksyttää tuoteomistajalla. Ilman tämän suostumusta ei muutoksia voida tehdä.
+
 * Kehitystiimi
   * Kehitystiimi on joukko aktiivisia ja yhteisötyökykyisiä kehittäjiä, 
     jotka rakentavat toimivan ohjelmiston ja rakentamista tukevan 
     kehitysympäristön. (muokataan)
+
 * Sidosryhmät
   * Kaikki ulkoiset toimijat, kuten loppukäyttäjät, hankehallinto tai 
     muut SCRUM tiimit.
