@@ -1,4 +1,6 @@
-# SCRUM
+# Alkusanat
+Alta löytyvä teksti on suurimmaltaosin, ellei jopa lähes kokonaisuudessaan, käännetty [Scrum Guides](https://scrumguides.org/scrum-guide.html#scrum-events) sivuston pohjalta. Kyseessä on siis n.95% puhdas käännös eikä tämän käännöksen kirjoittaja ota siitä kunniaa joka ei hänelle kuulu. (Lisenssi sekä alkuperäiset kirjoittajat lisätään myöhemmin)
+
 ## SCRUM määritelmä
 SCRUM (tai Scrum) on työkalu, joka tarjoaa yrityksille sekä organisaatioille puitteet tuottaa arvoa ratkaisemalla monimutkaisia ongelmia mukautuvilla ratkaisuilla. Käytännössä Scrum vaatii Scrum Masteria edistämään ympäristöä jossa:
 1. Tuoteomistaja (Product Owner) järjestelee ratkaistavan projektin Product Backlog:iin (Työjono).
@@ -95,3 +97,20 @@ Organisaatiota Scrum Master palvelee mm:
   * Kaikki ulkoiset toimijat, kuten loppukäyttäjät, hankehallinto tai 
     muut SCRUM tiimit.
 
+## SCRUM "tapahtumat"
+SCRUM:issa jokainen tapahtuma on mahdollisuus tarkastella ja muokata SCRUM artefakteja. Jokainen tapahtuma on suunniteltu mahdollistamaan prosessissa vaadittua läpinäkyvyyttä. Tapahtumien toteuttamatta jättäminen johtaa menetettyyn mahdollisuuteen tarkastella ja muokata prosessia. SCRUM:in tapahtumat on tarkoitettu luomaan säännöllisyyttä ja minimoimaan SCRUM:in ulkopuolisia palavereja. Ihanne tilanteessa kaikki tapahtumat järjestetään samaan aikaan samassa paikassa. Käytännössä tämä ei kuitenkaan ole pakollista.
+
+SCRUM sisältää seuraavat tapahtumat:
+* Sprintti (Sprint)
+
+* Sprintin suunnittelu (Sprint Planning)
+
+* Päivittäinen SCRUM (Daily Scrum)
+
+* Sprinttikatselmointi(Sprint Review)
+
+* Sprint retrospektiivi
+
+
+
+## SCRUM Artefaktit
