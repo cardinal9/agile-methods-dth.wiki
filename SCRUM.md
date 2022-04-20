@@ -25,7 +25,6 @@ SCRUM tiimi on lähtökohtaisesti kooltaan pieni. Tiimi työskentelee itsenäise
     * Luo ja kommunikoi selkeästi työjonon sisällön.
     * Järjestelee ja ylläpitää (päivittää) työjonon sisältöä.
     * Huolehtii että tiimi ymmärtää työjonon määritellyt tehtävät.
-  * 
 
 Tuoteomistaja voi itse hoitaa edellä luetellut tehtävät tai delegoida ne muiden hoidettaviksi. Joka tapauksessa vastuu säilyy tuoteomistajalla.
 Jotta tuoteomistaja onnistuu tehtävissään tulee koko organisaation kunnioittaa tämän tekemiä päätöksiä. Tuoteomistajan tekemiä ratkaisuja voi tarkastella työjonon sisällöstä ja järjestyksestä sekä Sprintin katselmuksessa.
