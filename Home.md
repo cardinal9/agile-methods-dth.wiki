@@ -9,6 +9,7 @@ Tämän wikin tarkoituksena on toimia ketterän kehityksen ohjeistuksena Digital
 ## Mitä wiki pitää sisällään:
 ### Ketterä kehitys (Agile)
   * Mikä, mitä, miten?
+### Kanban
 ### Projektinhallinta
   * Roolit
   * Metodit
