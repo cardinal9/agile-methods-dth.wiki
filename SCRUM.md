@@ -15,7 +15,7 @@ SCRUM ei ole työskentelyä tai työkulttuuria tiukasti määräävä ohjesään
 ## Roolit
 SCRUM tiimi on lähtökohtaisesti kooltaan pieni. Tiimi työskentelee itsenäisesti ja päättää itse kuka tekee mitä, milloin ja miten. Roolit jotka SCRUM tunnistaa ovat:
 ###  Tuoteomistaja
-  * Tuoteomistajan vastuulla on työjonon hallinta. Tuoteomistaja 
+Tuoteomistajan vastuulla on työjonon hallinta. Tuoteomistaja 
     huolehtii, että tiimi tuottaa mahdollisimman paljon lisäarvoa 
     sidosryhmille. Mitä tällä käytännössä tarkoitetaan voi 
     vaihdella välillä suurestikin eri organisaatioiden ja tiimien 
@@ -42,12 +42,12 @@ SCRUM tiimi on lähtökohtaisesti kooltaan pieni. Tiimi työskentelee itsenäise
     muutoksia voida tehdä.
 
 ###  Kehitystiimi
-  * Kehitystiimi on joukko aktiivisia ja työlleen omistautuneita 
-    tekijöitä, jotka ovat sitoutuneet luomaan minkä tahansa 
-    käyttökelpoisen lisäyksen sprinttien aikana.
-  * Kehitystiimin osaamisvaatimukset ovat usein laajoja ja vaihtelevat 
-    töiden mukaan.
-  * Kehitystiimin on aina vastuussa:
+Kehitystiimi on joukko aktiivisia ja työlleen omistautuneita 
+tekijöitä, jotka ovat sitoutuneet luomaan minkä tahansa 
+käyttökelpoisen lisäyksen sprinttien aikana.
+
+Kehitystiimin osaamisvaatimukset ovat usein laajoja ja vaihtelevat töiden mukaan.
+  * Kehitystiimi on aina vastuussa:
     * Sprintin työjonon luonnista. Sprintin työjono kattaa vain kyseisen 
       sprintin tehtävät, se ei siis ole sama kuin projektin työjono.
     * Laadun varmistamisesta noudattamalla Valmis-määritelmää 
@@ -57,9 +57,9 @@ SCRUM tiimi on lähtökohtaisesti kooltaan pieni. Tiimi työskentelee itsenäise
     * Pitämään toisiaan tilivelvollisina ammattilaisina.
 
 ###  Scrum Master
-  * Scrum Master on vastuussa SCRUM:in toteuttamisesta. Hänen 
-    vastuullaan on auttaa kehitystiimiä sekä organisaatiota ymmärtämään 
-    SCRUM:ia niin käytännössä kuin teoriassakin.
+Scrum Master on vastuussa SCRUM:in toteuttamisesta. Hänen 
+vastuullaan on auttaa kehitystiimiä sekä organisaatiota ymmärtämään 
+SCRUM:ia niin käytännössä kuin teoriassakin.
   * Scrum Masterin vastuulla on kehitystiimin tehokkuudesta huolehtiminen. Scrum Master 
     mahdollistaa kehitystiimin toiminnan kehittämisen SCRUM:in 
     määrittelemien raamien sisällä.
@@ -97,19 +97,43 @@ Organisaatiota Scrum Master palvelee mm:
   * Kaikki ulkoiset toimijat, kuten loppukäyttäjät, hankehallinto tai 
     muut SCRUM tiimit.
 
-## SCRUM "tapahtumat"
+## SCRUM tapaamiset
 SCRUM:issa jokainen tapahtuma on mahdollisuus tarkastella ja muokata SCRUM artefakteja. Jokainen tapahtuma on suunniteltu mahdollistamaan prosessissa vaadittua läpinäkyvyyttä. Tapahtumien toteuttamatta jättäminen johtaa menetettyyn mahdollisuuteen tarkastella ja muokata prosessia. SCRUM:in tapahtumat on tarkoitettu luomaan säännöllisyyttä ja minimoimaan SCRUM:in ulkopuolisia palavereja. Ihanne tilanteessa kaikki tapahtumat järjestetään samaan aikaan samassa paikassa. Käytännössä tämä ei kuitenkaan ole pakollista.
 
 SCRUM sisältää seuraavat tapahtumat:
-* Sprintti (Sprint)
+### Sprintti (Sprint)
+  * Sprintti on ennalta määritellyn pituinen viikon - kuukauden mittainen etappi, jonka tarkoituksena on tuoda työskentelyyn johdonmukaisuutta.
+    Uusi sprintti aloitetaan heti edellisen päätyttyä.
+  * Sprintin suunnittelu, päivittäiset SCRUM tapaamiset, sprinttikatselmoinnit ja sprint retrospektiivit pidetään sprintin aikana.
+  * Sprintin aikana:
+   * Ei tehdä sprintin tavoitteita vaarantavia muutoksia.
+   * Laatu ei heikkene.
+   * Tuotteen työjonoa hiotaan tarvittaessa.
+   * Sprintin kattavuutta voidaan tarkentaa tai uudelleen neuvotella tuoteomistajan kanssa kun opitaan uutta.
 
-* Sprintin suunnittelu (Sprint Planning)
+Sprintit mahdollistavat ennakoimisen takaamalla vähintään kerran kuussa tapahtuvan prosessin katselmuksen tai muokkauksen etenemään paremmin projektin tavoitteita kohti. (outo lause, muokataan.)
 
-* Päivittäinen SCRUM (Daily Scrum)
+Jos sprintin "horisontti" on liian pitkä voi sprintin tavoitteesta tulla turha, se saattaa monimutkaistua ja riskit saattavat kasvaa. Lyhyemmät sprintit mahdollistavat laajemmat mahdollisuudet oppimiselle ja rajoittavat riskejä pienemmälle aikaikkunalle. Jokaista sprinttiä kannattaa ajatella omana pienenä projektinaan.
 
-* Sprinttikatselmointi(Sprint Review)
+Sprintti voidaan perua jos sprintin tavoite muuttuu turhaksi. Vain tuoteomistajalla on tähän valta ja oikeus.
 
-* Sprint retrospektiivi
+### Sprintin suunnittelu (Sprint Planning)
+
+
+
+### Päivittäinen SCRUM tapaaminen (Daily Scrum)
+
+
+
+### Sprinttikatselmointi(Sprint Review)
+Sprinttikatselmoinnin tarkoituksena on tarkastella sprintin tuloksia ja päättää seuraavista askelista. Scrum tiimi esittelee tuloksia sidosryhmille jonka jälkeen keskustellaan työn etenemisestä kohti tuotannon tavoitetta.
+
+Katselmoinnin aikana tiimi ja sidosryhmän edustajat käyvät läpi mitä on saatu aikaan ja mikä on muuttunut. Tämä pohjalta sovitaan mitä tehdään seuraavaksi. Tuotteen työjonoa voidaan tässä kohtaa muokata.
+
+Katselmointi on toiseksi viimeinen osa sprinttiä ja tulisi olla kestoltaan maksimissaan 4h / kuukausi. Lyhyemmissä sprinteissä kesto lyhyempi.
+
+
+### Sprint retrospektiivi
 
 
 
