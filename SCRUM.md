@@ -122,7 +122,15 @@ Sprintti voidaan perua jos sprintin tavoite muuttuu turhaksi. Vain tuoteomistaja
 
 
 ### Päivittäinen SCRUM tapaaminen (Daily Scrum)
+Päivittäisen SCRUM tapaamisen, jatkossa lyhennettynä dailyn, tarkoituksena on tarkastella työn etenemistä kohti sprintin tavoitetta sekä tarvittaessa muokata sprintin työjonoa.
 
+Daily on kestoltaan 15 minuutin mittainen kehitystiimin välinen tapaaminen. Yleensä daily pidetään samassa paikassa samalla ajankohdalla, mutta tiimi itse päättää miten parhaiten dailynsa hoitavat. Joillekin voi toimia paremmin esimerkiksi yhdessä kahvilasta kahvin hakeminen. Samalla voidaan daily hoitaa pois alta. Jos tuoteomistaja tai Scrum Master ovat aktiivisesti projektissa mukana, voivat he osallistua dailyyn kehittäjän roolissa.
+
+Kehitystiimi voivat itse valita rakenteet ja tekniikat joita käyttävät, kunhan daily keskittyy työn edistämisen tarkasteluun ja tuottaa työsuunnitelman päivälle. Tämän tarkoituksena on lisätä fokusta ja kehittää itsenäistä työskentelyä.
+
+Dailyt edistävät kommunikaatiota, auttavat tunnistamaan esteitä, kannustavat nopeaan päätöksentekoon ja näin eliminoivat tarpeen muille tapaamisille.
+
+Daily ei missään nimessä ole ainoa paikka kehitystiimille keskustella suunnitelmista. Usein kehitystiimi tapaa päivänmittaan teknisempien kysymysten parissa.
 
 
 ### Sprinttikatselmointi(Sprint Review)
@@ -134,7 +142,12 @@ Katselmointi on toiseksi viimeinen osa sprinttiä ja tulisi olla kestoltaan maks
 
 
 ### Sprint retrospektiivi
+Retrospektiivin tarkoituksena on suunnitella ja kehittää keinoja parantaa työn laatua sekä tehokkuutta.
 
+Scrum tiimi arvioi kuinka yksilöt, kohtaamiset, prosessit, työkalut ja valmiin määritelmä toimivat / toteutuivat. Tarkasteltavat osa-alueet usein vaihtelevat työnkuvan mukaan. Harhaan johtaneita tekijöitä pyritään tunnistamaan ja niiden syitä tutkitaan. Scrum tiimi keskustelee ja käy läpi mikä toimi, mitä ongelmia kohdattiin ja kuinka niistä selvittiin tai ei selvitty sprintin aikana.
+
+Scrum tiimi tunnistaa hyödyllisimmät muutokset tehostaakseen toimintaansa. Hyödyllisimmät muutokset pyritään käsittelemään mahdollisimman pian. Tarvittaessa ne voidaan myös lisätä seuraavan sprintin työjonoon.
+Sprint retrospektiivi päättää sprintin. Se kestää maksimissaan kolme tuntia / kuukauden mittainen sprintti. Muussa tapauksessa kesto lyhyempi.
 
 
 ## SCRUM Artefaktit
