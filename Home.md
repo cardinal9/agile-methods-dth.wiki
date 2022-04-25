@@ -17,7 +17,7 @@ Tämän wikin tarkoituksena on toimia ketterän kehityksen ohjeistuksena Digital
 ### SCRUM
   * Mikä, mitä, miten?
   * Roolit
-### Scrumban
+### Scrum-ban
 
 ## Mitä wiki ei pidä sisällään:
   * Tiukasti noudatettavia linjauksia.
