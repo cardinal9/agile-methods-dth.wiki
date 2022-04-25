@@ -70,7 +70,7 @@ Scrum Master toimii tiiviisti yhteistyössä lähes kaikkien muiden Scrum tiimin
   * Auttaa kehitystiimiä keskittymään luomaan arvokkaita lisäyksiä jotka 
     täyttävät Valmis-määritelmän vaatimukset.
   * Poistaa esteitä kehitystiimiä hidastamasta.
-  * Varmistaa kaikkien SCRUM tapaamiset pidetään ja että näiden 
+  * Varmistaa että kaikkin SCRUM tapaamiset pidetään ja että näiden 
     ilmapiiri säilyy positiivisena, pysyvät tehokkaina sekä pysyvät 
     sovitussa aikaikkunassa.
 
@@ -118,8 +118,20 @@ Jos sprintin "horisontti" on liian pitkä voi sprintin tavoitteesta tulla turha,
 Sprintti voidaan perua jos sprintin tavoite muuttuu turhaksi. Vain tuoteomistajalla on tähän valta ja oikeus.
 
 ### Sprintin suunnittelu (Sprint Planning)
+Sprintin suunnittelussa nimensä mukaisesti suunnitellaan sprintin aikana suoritettavat työt. Suunnitteluun osallistuu koko Scrum tiimi.
+Tuoteomistaja varmistaa osallistujen valmiuden keskustella tuotejonen sisällöstä ja kuinka he määrittävät tuotteen valmiuden. Scrum tiimi voi tarvittaessa kutsua mukaan muita henkilöitä sprintin suunnitteluun.
+Sprintin suunnittelu käsittelee seuraavia kolmea aihetta:
+### Miksi tämä sprintti on arvokas?
+Tuoteomistaja antaa ehdotuksen kuinka tuotteen arvoa voidaan kasvattaa sprintin aikana. Scrum tiimi määrittää yhdessä sprintin tavoitteen josta käy ilmi sidosryhmille miksi sprintti on arvokas. Sprintin tavoite tulee olla määritettynä ennen sprintin suunnittelun päättymistä.
 
+### Mitä voidaan tehdä tämän sprintin aikana?
+Kehitystiimi keskustelee tuoteomistajan kanssa mitä tehtäviä tuotejonosta otetaan tulevalle sprintille. Scrum tiimi voi tarvittaessa hioa tehtäviä prosessin edetessä.
+Sprintin aikana valmiiksi saatavan työmäärän arvioiminen voi olla haastavaa. Tämän määrittämisessä helpottaa kehitystiimin saama kokemus aiemmista sprinteistä sekä heidän Valmis-määritelmänsä.
 
+### Miten valitut työtehtävät saadaan tehdyksi?
+Jokaista tuotejonosta valittua työtehtävää varten kehitystiimi suunnittelee vaadittavan työn, jotta Valmis-tavoitteeseen päästään ajoissa. Tämä tehdään usein pilkkomalla tuotejonon tehtäviä pienemmiksi päivän tai vähemmän mittaisiksi osiksi. Toteutuksesta vastaa kehitystiimi. Muilla rooleilla ei sanavaltaa tähän.
+Sprintin tavoite, tuotejonosta valitut tehtävät sekä toteutus suunnitelma muodostavat yhdessä sprintin tuotejonon.
+Sprintin suunnittelu kestää korkeintaan kahdeksan tuntia / kuukauden mittainen sprintti. Lyhyemmissä sprinteissä kesto lyhyempi.
 
 ### Päivittäinen SCRUM tapaaminen (Daily Scrum)
 Päivittäisen SCRUM tapaamisen, jatkossa lyhennettynä dailyn, tarkoituksena on tarkastella työn etenemistä kohti sprintin tavoitetta sekä tarvittaessa muokata sprintin työjonoa.
@@ -151,3 +163,9 @@ Sprint retrospektiivi päättää sprintin. Se kestää maksimissaan kolme tunti
 
 
 ## SCRUM Artefaktit
+
+## Tuotejono
+
+## Sprintin tuotejono
+
+## Tuoteversio (Increment)
