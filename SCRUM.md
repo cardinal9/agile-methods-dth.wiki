@@ -189,8 +189,12 @@ Sprintin tuotejono koostuu kolmesta osasta:
  * Tuotteen tuotejonosta sprinttiin valitut tehtävät (mitä)
  * Toiminnan suunnitelma tuoteversion toimittamiseksi (miten)
 
+Sprintin tuotejono on kehittäjiltä kehittäjille. Se antaa reaaliaikaisen kuvan kehitystiimin suunnittelemasta työstä, joka sprintin aikana tehdään, jotta sprintin tavoitteet täyttyisivät.
+Samalla sprintin tuotejonoa päivitetään sprintin aikana kun opitaan uutta. Sen tulisi pitää sisällään tarpeeksi tarkat yksityiskohdat, jotta kehitystiimi pystyy tarkkailemaan edistymistään päivittäisissä SCRUM tapaamisissa.
+
 #### Sitoutuminen: Sprintin tavoite
 
 
 ### Tuoteversio (Increment)
 
+#### Sitoutuminen: Valmis-määritelmä
