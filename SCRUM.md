@@ -184,6 +184,12 @@ Tuotteen tavoitteessa kuvaillaan tuotteen tulevaisuuden tila joka voi toimita Sc
 Tuotteen lopputavoite on Scrum tiimin pitkän aikavälin tavoite. Tiimin tulee täyttää (tai hylätä) yksi tavoite ennen seuraavan aloittamista.
 
 ### Sprintin tuotejono (ST)
+Sprintin tuotejono koostuu kolmesta osasta: 
+ * Sprintin tavoite (miksi)
+ * Tuotteen tuotejonosta sprinttiin valitut tehtävät (mitä)
+ * Toiminnan suunnitelma tuoteversion toimittamiseksi (miten)
+
+#### Sitoutuminen: Sprintin tavoite
 
 
 ### Tuoteversio (Increment)
