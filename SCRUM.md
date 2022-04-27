@@ -181,6 +181,8 @@ Kehitystiimi on vastuussa työmäärän koosta. Tuoteomistaja voi vaikuttaa kehi
 #### Sitoutuminen: Tuotteen tavoite
 Tuotteen tavoitteessa kuvaillaan tuotteen tulevaisuuden tila joka voi toimita Scrum tiimin tavoitteena. Tuotteen lopputavoite on luettavissa tuotteen tuotejonossa. Kaikki muu tuotejonosta määrittää miten tuotteen tavoite saavutetaan.
 
+Tuotteen lopputavoite on Scrum tiimin pitkän aikavälin tavoite. Tiimin tulee täyttää (tai hylätä) yksi tavoite ennen seuraavan aloittamista.
+
 ### Sprintin tuotejono (ST)
 
 
