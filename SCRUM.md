@@ -163,9 +163,25 @@ Sprint retrospektiivi päättää sprintin. Se kestää maksimissaan kolme tunti
 
 
 ## SCRUM Artefaktit
+Scrum arftefaktit edustavat  työtä tai arvoa. Ne on suunniteltu maksimoimaan tärkeän tiedon läpinäkyvyyttä. 
+Jokainen artefakti sitoutuu varmistamaan sellaisen informaation tuottamiseen joka parantaa läpinäkyvyyttä ja fokusta edistymisen seurantaan:
+* Tuotteen tuotejonolle se tuotteen tavoite.
+* Sprintin tuotejonolle se on sprintin tavoite.
+* Tuoteversiolle se on Valmiin määritelmä.
+Nämä sitoutumiset ovat olemassa varmistaakseen empiirisyyden sekä Scrumin arvot Srcum tiimille ja sidosryhmille.
 
-## Tuotejono
+### Tuotteen tuotejono (TT)
+Tuotteen tuotejono on järjestelty lista siitä, mitä tuotteen parantamiseksi tarvitaan. Se on samalla Scrum tiimin ainoa alusta työtehtäville.
+TT:n tehtävät, jotka voidaan saada valmiiksi yhden sprintin aikana, määritellään kypsiksi sprintin suunnittelussa.
 
-## Sprintin tuotejono
+TT hiomisella tarkoitetaan prosessia, jossa TT:n tehtävät pilkotaan pienempiin osiin. Tämä prosessi on jatkuva tietojen, kuten kuvaamisen, tilauksen ja koon lisäämiseksi. Ominaisuudet usein vaihtelevat vastuualueiden mukaan.
 
-## Tuoteversio (Increment)
+Kehitystiimi on vastuussa työmäärän koosta. Tuoteomistaja voi vaikuttaa kehitystiimiin auttamalla heitä ymmärtämään ja tekemään kompromisseja.
+
+#### Kettu
+
+### Sprintin tuotejono (ST)
+
+
+### Tuoteversio (Increment)
+
