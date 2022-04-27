@@ -179,7 +179,7 @@ TT hiomisella tarkoitetaan prosessia, jossa TT:n tehtävät pilkotaan pienempiin
 Kehitystiimi on vastuussa työmäärän koosta. Tuoteomistaja voi vaikuttaa kehitystiimiin auttamalla heitä ymmärtämään ja tekemään kompromisseja.
 
 #### Sitoutuminen: Tuotteen tavoite
-Tuotteen tavoitteessa
+Tuotteen tavoitteessa kuvaillaan tuotteen tulevaisuuden tila joka voi toimita Scrum tiimin tavoitteena. Tuotteen lopputavoite on luettavissa tuotteen tuotejonossa. Kaikki muu tuotejonosta määrittää miten tuotteen tavoite saavutetaan.
 
 ### Sprintin tuotejono (ST)
 
