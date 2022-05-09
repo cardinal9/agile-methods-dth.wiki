@@ -193,7 +193,8 @@ Sprintin tuotejono on kehittäjiltä kehittäjille. Se antaa reaaliaikaisen kuva
 Samalla sprintin tuotejonoa päivitetään sprintin aikana kun opitaan uutta. Sen tulisi pitää sisällään tarpeeksi tarkat yksityiskohdat, jotta kehitystiimi pystyy tarkkailemaan edistymistään päivittäisissä SCRUM tapaamisissa.
 
 #### Sitoutuminen: Sprintin tavoite
-
+Sprintin tavoite on nimensä mukaisesti sprintin ainoa tavoite. Vaikka kehitystiimi sitoutuu sprintin tavoitteeseen, tarjoaa tavoite myös joustoa vaadittavan työn määrän suhteen. Sprintin tavoite kannustaa tiimiä työskentelemään yhdessä.
+Sprintin tavoite luodaan sprintin suunnittelun aikana ja lisätään sprintin tuotejonoon. Sprintin aikana kehitystiimin tulee keskittyä sprintin tavoitteisiin. Jos työ osoittautuu muuksi kuin oletettiin, tiimi neuvottelee tuoteomistajan kanssa sprintin tuotejonen rajauksesta sprintin aikana ilman, että se vaikuttaa sprintin tavoitteisiin.
 
 ### Tuoteversio (Increment)
 
