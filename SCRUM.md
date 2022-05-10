@@ -190,14 +190,17 @@ Sprintin tuotejono koostuu kolmesta osasta:
  * Toiminnan suunnitelma tuoteversion toimittamiseksi (miten)
 
 Sprintin tuotejono on kehittäjiltä kehittäjille. Se antaa reaaliaikaisen kuvan kehitystiimin suunnittelemasta työstä, joka sprintin aikana tehdään, jotta sprintin tavoitteet täyttyisivät.
-Samalla sprintin tuotejonoa päivitetään sprintin aikana kun opitaan uutta. Sen tulisi pitää sisällään tarpeeksi tarkat yksityiskohdat, jotta kehitystiimi pystyy tarkkailemaan edistymistään päivittäisissä SCRUM tapaamisissa.
+
+Sprintin tuotejonoa päivitetään sprintin aikana samalla kun opitaan uutta. Sen tulisi pitää sisällään tarpeeksi tarkat yksityiskohdat, jotta kehitystiimi pystyy tarkkailemaan edistymistään päivittäisissä SCRUM tapaamisissa.
 
 #### Sitoutuminen: Sprintin tavoite
 Sprintin tavoite on nimensä mukaisesti sprintin ainoa tavoite. Vaikka kehitystiimi sitoutuu sprintin tavoitteeseen, tarjoaa tavoite myös joustoa vaadittavan työn määrän suhteen. Sprintin tavoite kannustaa tiimiä työskentelemään yhdessä.
+
 Sprintin tavoite luodaan sprintin suunnittelun aikana ja lisätään sprintin tuotejonoon. Sprintin aikana kehitystiimin tulee keskittyä sprintin tavoitteisiin. Jos työ osoittautuu muuksi kuin oletettiin, tiimi neuvottelee tuoteomistajan kanssa sprintin tuotejonen rajauksesta sprintin aikana ilman, että se vaikuttaa sprintin tavoitteisiin.
 
 ### Tuoteversio (Increment)
 Tuoteversio on askel kohti tuotteen tavoitetta. Jokainen tuoteversio lisää uutta aiempiin tuoteversioihin ja on tarkkaan varmistettu, että jokainen tuoteversio on yhteensopiva toistensa kanssa. Jotta tuoteversio voi tuottaa lisäarvoa tulee sen olla käytettävä.
+
 Useampia tuoteversioita voidaan luoda sprintin sisällä. Näiden tuoteversioiden yhteissumma esitetään sprintin katselmuksessa. Tuoteversio voidaan myös tarvittaessa toimittaa sidosryhmille ennen sprintin loppua. Sprintin katselmuksen ei tulisi koskaan antaa toimia esteenä lisäarvon tuotolle.
 Tehtyä työtä ei voida sisällyttää tuoteversioon jos se ei sisälly Valmiin-määritelmään.
 
