@@ -203,7 +203,11 @@ Tehtyä työtä ei voida sisällyttää tuoteversioon jos se ei sisälly Valmiin
 
 #### Sitoutuminen: Valmiin määritelmä
 Valmiin määritelmä on virallinen kuvaus tilasta jolloin tuoteversio täyttää tuotteelle asetetut vaatimukset.
+
 Heti kun tuotteen tuotejonon osa täyttää Valmiin määritelmän, tuoteversio on valmis.
+
 Valmiin määritelmä tuo prosessiin läpinäkyvyyttä tarjoamalla kaikille yhteisen ymmärryksen siitä mitkä työt on saatettu tuoteversiossa valmiiksi. Jos tuotteen tuotejonon osa ei täytä Valmiin määritelmää, ei sitä voida julkaista tai edes esitellä sprint katselmuksessa. Sen sijaan se palautetaan takaisin tuotteen tuotejonoon myöhemmin uudelleen harkittavaksi.
+
 Jos Valmiin määritelmä tuoteversiolle on osa organisaation perustoimintoja, kaikkien Scrum tiimien tulee käyttää tätä minimi vaatimuksena. Jos taas määritelmä tuoteversiolla ei ole osa organisaation perustoimintoja, tulee Scrum tiimin luoda tuotteelle sopiva Valmiin määritelmä.
+
 Kehitystiimin tulee mukautua Valmiin määritelmään. Jos useampi Scrum tiimi työskentelee saman projekin parissa, tulee niiden yhdessä määrittää sekä noudattaa samaa Valmiin määritelmää.
