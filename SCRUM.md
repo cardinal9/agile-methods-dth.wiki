@@ -119,13 +119,16 @@ Sprintti voidaan perua jos sprintin tavoite muuttuu turhaksi. Vain tuoteomistaja
 
 ### Sprintin suunnittelu (Sprint Planning)
 Sprintin suunnittelussa nimensä mukaisesti suunnitellaan sprintin aikana suoritettavat työt. Suunnitteluun osallistuu koko Scrum tiimi.
+
 Tuoteomistaja varmistaa osallistujen valmiuden keskustella tuotejonen sisällöstä ja kuinka he määrittävät tuotteen valmiuden. Scrum tiimi voi tarvittaessa kutsua mukaan muita henkilöitä sprintin suunnitteluun.
 Sprintin suunnittelu käsittelee seuraavia kolmea aihetta:
+
 ### Miksi tämä sprintti on arvokas?
 Tuoteomistaja antaa ehdotuksen kuinka tuotteen arvoa voidaan kasvattaa sprintin aikana. Scrum tiimi määrittää yhdessä sprintin tavoitteen josta käy ilmi sidosryhmille miksi sprintti on arvokas. Sprintin tavoite tulee olla määritettynä ennen sprintin suunnittelun päättymistä.
 
 ### Mitä voidaan tehdä tämän sprintin aikana?
 Kehitystiimi keskustelee tuoteomistajan kanssa mitä tehtäviä tuotejonosta otetaan tulevalle sprintille. Scrum tiimi voi tarvittaessa hioa tehtäviä prosessin edetessä.
+
 Sprintin aikana valmiiksi saatavan työmäärän arvioiminen voi olla haastavaa. Tämän määrittämisessä helpottaa kehitystiimin saama kokemus aiemmista sprinteistä sekä heidän Valmiin-määritelmänsä.
 
 ### Miten valitut työtehtävät saadaan tehdyksi?
@@ -168,6 +171,7 @@ Jokainen artefakti sitoutuu varmistamaan sellaisen informaation tuottamiseen jok
 * Tuotteen tuotejonolle se tuotteen tavoite.
 * Sprintin tuotejonolle se on sprintin tavoite.
 * Tuoteversiolle se on Valmiin määritelmä.
+
 Nämä sitoutumiset ovat olemassa varmistaakseen empiirisyyden sekä Scrumin arvot Srcum tiimille ja sidosryhmille.
 
 ### Tuotteen tuotejono (TT)
