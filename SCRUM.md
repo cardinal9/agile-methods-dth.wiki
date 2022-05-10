@@ -50,7 +50,7 @@ Kehitystiimin osaamisvaatimukset ovat usein laajoja ja vaihtelevat töiden mukaa
   * Kehitystiimi on aina vastuussa:
     * Sprintin työjonon luonnista. Sprintin työjono kattaa vain kyseisen 
       sprintin tehtävät, se ei siis ole sama kuin projektin työjono.
-    * Laadun varmistamisesta noudattamalla Valmis-määritelmää 
+    * Laadun varmistamisesta noudattamalla Valmiin-määritelmää 
       (Definition of Done).
     * Päivittäisestä suunnittelusta ja sen sopeuttamisesta sopimaan 
       sprintin tavoitteisiin.
@@ -68,7 +68,7 @@ Scrum Master toimii tiiviisti yhteistyössä lähes kaikkien muiden Scrum tiimin
   * Kannustamalla ja valmentamalla tiiminjäseniä itsensä johtamiseen 
     (tarvitaan parempi sana tälle) sekä ristikkäistoiminnallisuuteen.
   * Auttaa kehitystiimiä keskittymään luomaan arvokkaita lisäyksiä jotka 
-    täyttävät Valmis-määritelmän vaatimukset.
+    täyttävät Valmiin-määritelmän vaatimukset.
   * Poistaa esteitä kehitystiimiä hidastamasta.
   * Varmistaa että kaikkin SCRUM tapaamiset pidetään ja että näiden 
     ilmapiiri säilyy positiivisena, pysyvät tehokkaina sekä pysyvät 
@@ -126,10 +126,10 @@ Tuoteomistaja antaa ehdotuksen kuinka tuotteen arvoa voidaan kasvattaa sprintin 
 
 ### Mitä voidaan tehdä tämän sprintin aikana?
 Kehitystiimi keskustelee tuoteomistajan kanssa mitä tehtäviä tuotejonosta otetaan tulevalle sprintille. Scrum tiimi voi tarvittaessa hioa tehtäviä prosessin edetessä.
-Sprintin aikana valmiiksi saatavan työmäärän arvioiminen voi olla haastavaa. Tämän määrittämisessä helpottaa kehitystiimin saama kokemus aiemmista sprinteistä sekä heidän Valmis-määritelmänsä.
+Sprintin aikana valmiiksi saatavan työmäärän arvioiminen voi olla haastavaa. Tämän määrittämisessä helpottaa kehitystiimin saama kokemus aiemmista sprinteistä sekä heidän Valmiin-määritelmänsä.
 
 ### Miten valitut työtehtävät saadaan tehdyksi?
-Jokaista tuotejonosta valittua työtehtävää varten kehitystiimi suunnittelee vaadittavan työn, jotta Valmis-tavoitteeseen päästään ajoissa. Tämä tehdään usein pilkkomalla tuotejonon tehtäviä pienemmiksi päivän tai vähemmän mittaisiksi osiksi. Toteutuksesta vastaa kehitystiimi. Muilla rooleilla ei sanavaltaa tähän.
+Jokaista tuotejonosta valittua työtehtävää varten kehitystiimi suunnittelee vaadittavan työn, jotta Valmiin-tavoitteeseen päästään ajoissa. Tämä tehdään usein pilkkomalla tuotejonon tehtäviä pienemmiksi päivän tai vähemmän mittaisiksi osiksi. Toteutuksesta vastaa kehitystiimi. Muilla rooleilla ei sanavaltaa tähän.
 Sprintin tavoite, tuotejonosta valitut tehtävät sekä toteutus suunnitelma muodostavat yhdessä sprintin tuotejonon.
 Sprintin suunnittelu kestää korkeintaan kahdeksan tuntia / kuukauden mittainen sprintti. Lyhyemmissä sprinteissä kesto lyhyempi.
 
@@ -197,5 +197,13 @@ Sprintin tavoite on nimensä mukaisesti sprintin ainoa tavoite. Vaikka kehitysti
 Sprintin tavoite luodaan sprintin suunnittelun aikana ja lisätään sprintin tuotejonoon. Sprintin aikana kehitystiimin tulee keskittyä sprintin tavoitteisiin. Jos työ osoittautuu muuksi kuin oletettiin, tiimi neuvottelee tuoteomistajan kanssa sprintin tuotejonen rajauksesta sprintin aikana ilman, että se vaikuttaa sprintin tavoitteisiin.
 
 ### Tuoteversio (Increment)
+Tuoteversio on askel kohti tuotteen tavoitetta. Jokainen tuoteversio lisää uutta aiempiin tuoteversioihin ja on tarkkaan varmistettu, että jokainen tuoteversio on yhteensopiva toistensa kanssa. Jotta tuoteversio voi tuottaa lisäarvoa tulee sen olla käytettävä.
+Useampia tuoteversioita voidaan luoda sprintin sisällä. Näiden tuoteversioiden yhteissumma esitetään sprintin katselmuksessa. Tuoteversio voidaan myös tarvittaessa toimittaa sidosryhmille ennen sprintin loppua. Sprintin katselmuksen ei tulisi koskaan antaa toimia esteenä lisäarvon tuotolle.
+Tehtyä työtä ei voida sisällyttää tuoteversioon jos se ei sisälly Valmiin-määritelmään.
 
-#### Sitoutuminen: Valmis-määritelmä
+#### Sitoutuminen: Valmiin määritelmä
+Valmiin määritelmä on virallinen kuvaus tilasta jolloin tuoteversio täyttää tuotteelle asetetut vaatimukset.
+Heti kun tuotteen tuotejonon osa täyttää Valmiin määritelmän, tuoteversio on valmis.
+Valmiin määritelmä tuo prosessiin läpinäkyvyyttä tarjoamalla kaikille yhteisen ymmärryksen siitä mitkä työt on saatettu tuoteversiossa valmiiksi. Jos tuotteen tuotejonon osa ei täytä Valmiin määritelmää, ei sitä voida julkaista tai edes esitellä sprint katselmuksessa. Sen sijaan se palautetaan takaisin tuotteen tuotejonoon myöhemmin uudelleen harkittavaksi.
+Jos Valmiin määritelmä tuoteversiolle on osa organisaation perustoimintoja, kaikkien Scrum tiimien tulee käyttää tätä minimi vaatimuksena. Jos taas määritelmä tuoteversiolla ei ole osa organisaation perustoimintoja, tulee Scrum tiimin luoda tuotteelle sopiva Valmiin määritelmä.
+Kehitystiimin tulee mukautua Valmiin määritelmään. Jos useampi Scrum tiimi työskentelee saman projekin parissa, tulee niiden yhdessä määrittää sekä noudattaa samaa Valmiin määritelmää.
