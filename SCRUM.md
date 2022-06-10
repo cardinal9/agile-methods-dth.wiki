@@ -151,7 +151,7 @@ Daily ei missään nimessä ole ainoa paikka kehitystiimille keskustella suunnit
 ### Sprinttikatselmointi(Sprint Review)
 Sprinttikatselmoinnin tarkoituksena on tarkastella sprintin tuloksia ja päättää seuraavista askelista. Scrum tiimi esittelee tuloksia sidosryhmille jonka jälkeen keskustellaan työn etenemisestä kohti tuotannon tavoitetta.
 
-Katselmoinnin aikana tiimi ja sidosryhmän edustajat käyvät läpi mitä on saatu aikaan ja mikä on muuttunut. Tämä pohjalta sovitaan mitä tehdään seuraavaksi. Tuotteen työjonoa voidaan tässä kohtaa muokata.
+Katselmoinnin aikana tiimi ja sidosryhmän edustajat käyvät läpi mitä on saatu aikaan ja mikä on muuttunut. Tämän pohjalta sovitaan mitä tehdään seuraavaksi. Tuotteen työjonoa voidaan tässä kohtaa muokata.
 
 Katselmointi on toiseksi viimeinen osa sprinttiä ja tulisi olla kestoltaan maksimissaan 4h / kuukausi. Lyhyemmissä sprinteissä kesto lyhyempi.
 
