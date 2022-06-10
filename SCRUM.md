@@ -148,7 +148,7 @@ Dailyt edistävät kommunikaatiota, auttavat tunnistamaan esteitä, kannustavat 
 Daily ei missään nimessä ole ainoa paikka kehitystiimille keskustella suunnitelmista. Usein kehitystiimi tapaa päivänmittaan teknisempien kysymysten parissa.
 
 
-### Sprinttikatselmointi(Sprint Review)
+### Sprinttikatselmointi (Sprint Review)
 Sprinttikatselmoinnin tarkoituksena on tarkastella sprintin tuloksia ja päättää seuraavista askelista. Scrum tiimi esittelee tuloksia sidosryhmille jonka jälkeen keskustellaan työn etenemisestä kohti tuotannon tavoitetta.
 
 Katselmoinnin aikana tiimi ja sidosryhmän edustajat käyvät läpi mitä on saatu aikaan ja mikä on muuttunut. Tämän pohjalta sovitaan mitä tehdään seuraavaksi. Tuotteen työjonoa voidaan tässä kohtaa muokata.
@@ -156,7 +156,7 @@ Katselmoinnin aikana tiimi ja sidosryhmän edustajat käyvät läpi mitä on saa
 Katselmointi on toiseksi viimeinen osa sprinttiä ja tulisi olla kestoltaan maksimissaan 4h / kuukausi. Lyhyemmissä sprinteissä kesto lyhyempi.
 
 
-### Sprint retrospektiivi
+### Sprint retrospektiivi (Sprint Retrospective)
 Retrospektiivin tarkoituksena on suunnitella ja kehittää keinoja parantaa työn laatua sekä tehokkuutta.
 
 Scrum tiimi arvioi kuinka yksilöt, kohtaamiset, prosessit, työkalut ja valmiin määritelmä toimivat / toteutuivat. Tarkasteltavat osa-alueet usein vaihtelevat työnkuvan mukaan. Harhaan johtaneita tekijöitä pyritään tunnistamaan ja niiden syitä tutkitaan. Scrum tiimi keskustelee ja käy läpi mikä toimi, mitä ongelmia kohdattiin ja kuinka niistä selvittiin tai ei selvitty sprintin aikana.
